@@ -1,1 +1,1 @@
-# Birthday-Cake-Candles-algo
+# Birthday-Cake-Candles-algo This program finds the tallest candle height and counts how many candles have that height. It then returns and prints the count, representing how many candles can be blown out.
